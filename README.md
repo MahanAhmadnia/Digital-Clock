@@ -10,7 +10,7 @@ The project displays the current time and date in real time and uses modern CSS 
 
 ## 🎬 Demo
 
-🔗 **Live Demo:** [View Live Demo](#)
+🔗 **Live Demo:** [https://mahanahmadnia.github.io/Digital-Clock/](#)
 
 ---
 
