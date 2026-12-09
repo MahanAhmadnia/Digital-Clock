@@ -1,72 +1,29 @@
-# ⏰ Digital Clock
-
-## 📖 Description
-
-A modern and simple **Digital Clock** built with **HTML, CSS, and JavaScript**.
-
-The project displays the current time and date in real time and uses modern CSS effects such as **Glassmorphism, gradients, and animations** to create a clean and attractive user interface.
-
+# my project
+## my project
+## my project
 ---
 
-## 🎬 Demo
-
-🔗 [Live Demo](https://mahanahmadnia.github.io/Digital-Clock/)
-
+*Italic*
+**bold**
+***Italic & bold***
 ---
 
-## 📸 Screenshot
-
-![Digital Clock Screenshot](./images/Screenshot%202026-09-09%20113956.png)
-
+[View my project]()
+![View my project]()
 ---
 
-## ✨ Features
-
-* 🕐 Displays the current time in real time
-* 📅 Displays the current date
-* 🔄 Updates the clock every second
-* 🎨 Modern Glassmorphism design
-* 🌈 Gradient background
-* 🔷 Animated decorative shapes
-* 📱 Responsive layout
-* ⚡ Built with pure HTML, CSS, and JavaScript
-* 🔖 Custom favicon
-* 🔍 SEO-friendly meta description
-
+Hi there! my name is `Mahan`. what is your name!?
+``` JavaScript is cool ```
+``` Mahan
 ---
 
-## 📂 Project Structure
-
-```text
-Digital-Clock/
-│
-├── index.html
-├── style.css
-├── script.js
-│
-├── images/
-│   └── clock.png
-│
-└── README.md
-```
-
-
+-[ ] create README.md
+-[*] conect to internet
+>[!NOTE]
+> warning...
 ---
 
-## 🛠️ Technologies Used
-
-* HTML5
-* CSS3
-* JavaScript (ES6+)
-
----
-
-## 👨‍💻 Author
-
-**MahanAhmadnia**
-
-Frontend Developer
-
----
-
-⭐ If you like this project, consider giving the repository a star!
+-main item
+ -second item
+1.first item
+2.second item
