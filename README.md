@@ -20,13 +20,17 @@
 
 Hi there! my name is `Mahan`. what is your name!?
 ``` JavaScript is cool ```
+
 ---
 
 -[ ] create README.md
 -[*] conect to internet
+
 >[!NOTE]
 > warning...
+>
 ---
+
 -main item
  -second item
 1.first item
